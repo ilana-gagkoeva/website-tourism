@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header-fixed-2" id="header">
+        <div class="hamburger-menu">
+
+            <div class="menu__btn" onclick="openBurger()">
+                <span></span>
+            </div>
+
+            <ul class="menu__box ">
+                <li class="menu-list__a-hover menu__list-item"><a class="menu__item" href="#">Программы</a>
+                    <ul class="sub-menu__list">
+                        <li class="sub-menu__list-item sub-menu__list-item-first "><a href=""
+                                class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                    </ul>
+                </li>
+                <li><a class="menu__item" href="#">О нас и о местах</a></li>
+                <li><a class="menu__item" href="#">Фотогалерея</a></li>
+                <li class="menu-list__a-hover menu__list-item"><a class="menu__item" href="#">Полезное</a>
+                    <ul class="sub-menu__list">
+                        <li class="sub-menu__list-item sub-menu__list-item-first"><a href=""
+                                class="sub-menu__link">Вопрос / Ответ</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Прокат снаряжения</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Гигиена в походе</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Техника безопасности и
+                                правила поведения в походе</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Одежда и обувь для
+                                похода</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Список походной
+                                аптечки</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Трудности в походе</a>
+                        </li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор спальника</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор рюкзака</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Как правильно уложить
+                                рюкзак</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Списки снаряжения</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Документы</a></li>
+
+                    </ul>
+                </li>
+                <li><a class="menu__item" href="#">Отзывы</a></li>
+                <li><a class="menu__item" href="#">Блог</a></li>
+                <li><a class="menu__item" href="#">Контакты</a></li>
+
+            </ul>
+        </div>
+        <div class="up-container">
+            <div class="header__container">
+                <div> <a href="" class="header__logo" id="header__logo">Family<span class="blue">Expedition</a> </span>
+                </div>
+                <div class="header__social">
+                    <img src="images/icons/instagram-black.svg" alt="inst" class="header__social-link" id="inst">
+                    <img src="images/icons/vk-black.svg" alt="inst" class="header__social-link" id="vk">
+                </div>
+                <nav class="navbar">
+                    <ul class="menu__list">
+                        <li class="menu__list-item menu-list__a-hover">
+                            <div class="navbar__container ">
+                                <a href="#home" class="navbar__a menu-list__a-hover">Программы</a>
+                                <a href="" class="navbar__a-arrow menu-list__a-hover"><img
+                                        src="images/icons/fixed-downarrow.png" alt="" class="navbar__a-arrow-img"></a>
+
+                            </div>
+                            <ul class="sub-menu__list">
+                                <li class="sub-menu__list-item sub-menu__list-item-first "><a href=""
+                                        class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu__list-item"><a href="#features" class="navbar__a">О нас и о местах</a></li>
+                        <li class="menu__list-item"> <a href="#products" class="navbar__a">Фотогалерея</a></li>
+                        <li class="menu__list-item menu-list__a-hover">
+                            <div class="navbar__container">
+                                <a href="#categories" class="navbar__a menu-list__a-hover">Полезное</a>
+                                <a href="" class="navbar__a-arrow menu-list__a-hover"><img
+                                        src="images/icons/fixed-downarrow.png" alt="" class="navbar__a-arrow-img"></a>
+                            </div>
+                            <ul class="sub-menu__list">
+                                <li class="sub-menu__list-item sub-menu__list-item-first"><a href=""
+                                        class="sub-menu__link">Вопрос / Ответ</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Прокат снаряжения</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Гигиена в походе</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Техника безопасности и
+                                        правила поведения в походе</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Одежда и обувь для
+                                        похода</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Список походной
+                                        аптечки</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Трудности в походе</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор спальника</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор рюкзака</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Как правильно уложить
+                                        рюкзак</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Списки снаряжения</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Документы</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="menu__list-item"><a href="" class="navbar__a">Отзывы</a></li>
+                        <li class="menu__list-item"><a href="" class="navbar__a">Блог</a></li>
+                        <li class="menu__list-item"><a href="#" class="navbar__a">Контакты</a></li>
+
+                    </ul>
+
+
+
+
+
+
+
+                </nav>
+
+                <div class="header__group contact">
+                    <div class="contact__container">
+                        <div class="contact__container_2">
+                            <img src="images/icons/phone-contact (1) 1.svg" alt="" class="contact__img">
+                            <div class="contact__number">+7 (495) 322 2332</div>
+                        </div>
+
+                        <a href="#popup" class="contact__link">Оставить заявку</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <main class="main">
+        <div class="banner3">
+            <div class="banner3__content">
+                <div class="banner3__links">
+                    <a href="" class="banner3__link">Главная</a>
+                    <div class="links__delimeter">|</div>
+                    <a href="" class="banner3__link">Блог</a>
+                    <div class="links__delimeter">|</div>
+                    <a href="" class="banner3__link">Отдых в Адыгее</a>
+
+                </div>
+                <h2 class="banner3__heading  heading">Отдых в Адыгее</h2>
+
+            </div>
+            <div class="banner3__bg"></div>
+
+            <img src="./images/adygeya-oblozhka-1 2.png" alt="obl" class="banner3__image">
+
+        </div>
+
+
+        <div class="text-container">
+            <p>
+                В Адыгее нет пиков, которые бы мечтали покорить опытные скалолазы, крутых пляжей и аквапарков. Но
+                поток
+                туристов сюда ежегодно растет на 8-10 процентов. В нынешнем году регион попал в пятерку наиболее
+                привлекательных для иностранцев, отдыхающих в России, уступив лишь таким мастодонтам как Москва,
+                Санкт-Петербург и Кубань. В чем же его секрет? В уникальной природе, богатой истории и необычных
+                фестивалях.
+            </p>
+            <p></p>
+            <p>
+                Республика Адыгея, полностью окруженная Краснодарским краем, считается одним из самых маленьких
+                субъектов страны. Что, впрочем, на руку путешественникам. За пару дней можно увидеть альпийские луга
+                с
+                табунами пасущихся коров и лошадей, каскады водопадов — почти как в Скандинавии, и резные гранитные
+                каньоны, напоминающие американские. Колоритные аулы, в которых седобородые старцы живут так же, как
+                их
+                предки пару веков назад, стоянки доисторических людей времен палеолита и мезолита, дольмены и
+                курганы.
+            </p>
+
+            <p></p>
+            <p>
+                Отдых в Адыгее в 2021 году прежде всего связан с горами. Эксперты ЮНЕСКО внесли их в список объектов
+                Всемирного наследия человечества. И посмотреть там действительно есть на что. Часть занята
+                знаменитым
+                Кавказским биосферным заповедником, где можно встретить и медведей, и волков, и серн (разрешение на
+                посещение нужно получать у администрации и пограничной службы). Часть оценена любителями хайкинга —
+                пешеходного туризма.
+            </p>
+
+            <p></p>
+            <p>
+                Отдых в Адыгее в 2021 году подойдет и семьям с детьми, и экстремалам, и романтикам. Для первых тут
+                есть
+                легкие тропы к водопадам и пещерам, небольшая канатная дорога и веревочный парк, для вторых —
+                дельтапланеризм, каньонинг и рафтинг. Ну а для любителей легенд и потрясающих видов тут вообще
+                раздолье:
+                что ни озеро — то история о любви, что ни фото — то шедевр.
+            </p>
+
+
+
+
+        </div>
+
+        <div class="text-container">
+
+            <img src="./images/moreImage.png" alt="" class="view-image">
+
+        </div>
+
+        <div class="text-container">
+            <h2>Где остановиться в Адыгее</h2>
+            <p>
+                Адыгея в горной части в 2021 году предлагает не так много вариантов жилья, поэтому лучше заранее
+                продумать маршрут и определиться, в какой стороне республики вы остановитесь на ночь. Самые
+                популярные
+                места отдыха — плато Лаго-Наки, поселок Каменномостский, станица Даховская и горное село Хамышки. В
+                будние дни номера там могут пустовать, а вот во время фестивалей или новогодних каникул все забито:
+                туристы бронируют их за пару месяцев.
+            </p>
+            <p></p>
+            <p>
+                Большая часть местных отелей — двухэтажные срубы, окруженные лесами. В таких обычно есть бассейны,
+                бильярд, сауны, просторные парковки и площадки для барбекю. За символическую плату (рублей 500-800)
+                можно снять комнату в домах местных бабушек. Если предпочитаете комфорт, можно остановиться в
+                четырехзвездочной гостинице в стиле барокко в Майкопе (около 5000 рублей за ночь). Учтите: многие
+                горные
+                турбазы находятся за пределами населенных пунктов, поэтому без машины попасть туда будет
+                проблематично.
+
+            </p>
+
+            <p></p>
+
+
+        </div>
+
+
+        <div class="text-container">
+            <div>
+                <img src="./images/moreImage.png" alt="" class="view-image">
+            </div>
+        </div>
+
+
+        <div class="text-container trip-info">
+            <h2>Как добраться</h2>
+            <ul class="trip-info__list">
+                <li><span> <strong>Самолет</strong>
+                        <br>
+                        Ближайший аэропорт в Краснодаре, каждый день из Москвы более 20 авиарейсов. Далее на
+                        автобусе в
+                        город Майкоп, сюда отправляется более 20 рейсов ежедневно с краснодарского
+                        автовокзала.</span>
+                </li>
+                <li><span><strong>Самолет</strong>
+                        <br>
+                        Ближайший аэропорт в Краснодаре, каждый день из Москвы более 20 авиарейсов. Далее на
+                        автобусе в
+                        город Майкоп, сюда отправляется более 20 рейсов ежедневно с краснодарского
+                        автовокзала.</span>
+                </li>
+                <li><span><strong>Самолет</strong>
+                        <br>
+                        Ближайший аэропорт в Краснодаре, каждый день из Москвы более 20 авиарейсов. Далее на
+                        автобусе в
+                        город Майкоп, сюда отправляется более 20 рейсов ежедневно с краснодарского
+                        автовокзала.</span>
+                </li>
+            </ul>
+        </div>
+
+
+        <div class="text-container">
+            <h2>Что попробовать в Адыгее</h2>
+            <p>
+                Это же Кавказ! Устроить себе праздник живота можно почти в любом заведении Адыгеи. Местная кухня
+                —
+                это
+                обилие мяса, кисломолочных продуктов, овощей и специй. Летом предпочитают салаты, мамалыгу и
+                айран,
+                зимой налегают на наваристые супы, баранину, курятину, картофель и соусы с чесноком и перцем.
+            </p>
+            <p></p>
+            <p>
+                Полный пансион в отеле или санатории обойдется в 1000 рублей в сутки, но можно забронировать только
+                завтраки, а обед и ужин устроить в каком-нибудь кафе, где открывается вид на горы. Средний чек за
+                полноценное горячее блюдо, десерт и напиток — 300-400 рублей.
+            </p>
+
+            <p></p>
+            <p>
+                Мы выбрали то, что стоит попробовать в Адыгее в первую очередь. Устройте себе настоящий гастротур.
+
+            </p>
+
+            <div class="content content1">
+                <img src="./images/tea.png" align="right" alt="">
+
+                <h4>Адыгейский чай</h4>
+                <p>Самый северный чай в мире стал брендом не так давно — меньше 10 лет назад, но уже успел
+                    завоевать
+                    кучу наград. Зимой температура в горах, на уровне 500 метров над уровнем моря, понижается до
+                    -20
+                    градусов, летом воздух прогревается до +40. Выращивать кусты в таких условиях тяжело, потому
+                    и
+                    пакет чая тут стоит дорого — от 1500 рублей за 100 граммов. Но специалисты говорят, что и
+                    вкус у
+                    него особый — терпкий и яркий. Зимой в кружку принято добавлять травяные сборы — для
+                    иммунитета.
+                </p>
+
+
+            </div>
+            <div class="content content2">
+                <img src="./images/cheese.png" align="left" alt="">
+
+                <h4>Адыгейский чай</h4>
+                <p>Самый северный чай в мире стал брендом не так давно — меньше 10 лет назад, но уже успел
+                    завоевать
+                    кучу наград. Зимой температура в горах, на уровне 500 метров над уровнем моря, понижается до
+                    -20
+                    градусов, летом воздух прогревается до +40. Выращивать кусты в таких условиях тяжело, потому
+                    и
+                    пакет чая тут стоит дорого — от 1500 рублей за 100 граммов. Но специалисты говорят, что и
+                    вкус у
+                    него особый — терпкий и яркий. Зимой в кружку принято добавлять травяные сборы — для
+                    иммунитета.
+                </p>
+
+            </div>
+        </div>
+
+
+
+
+        <div class="text-container">
+            <div class="data">01/02/2021</div>
+        </div>
+
+
+
+        <div class="container">
+            <div class="main__form-for-queistion">
+
+                <h2 class="heading--form">Остались <span class="half">вопросы?</span> Задайте их прямо
+                    сейчас</h2>
+
+                <form action="" class="main__form form">
+                    <div class="form__container">
+                        <label for="username--id" class="form__label form__username--label">Ваше имя</label>
+                        <input type="text" class="form__username" name="username" id="username--id"
+                            placeholder="Наталья">
+                    </div>
+                    <div class="form__container">
+                        <label for="" class="form__label form__telephone--label">Ваш телефон</label>
+                        <input type="number" name="telephone" class="form__telephone" id="telephone--id"
+                            placeholder="+ 7 (___) __ ___ ___">
+                    </div>
+                    <div class="form__container form__container-last">
+                        <button class="form__button--for-send">Отправить</button>
+                        <div class="form__personal-data">Нажимая на кнопку, вы даете согласие на обработку
+                            персональных
+                            данных</div>
+
+                    </div>
+
+
+
+                </form>
+
+
+
+
+            </div>
+
+        </div>
+
+
+
+    </main>
+    <footer class="footer">
+        <div class="up-container">
+            <div class="footer-container">
+
+                <div class="first-block block">
+                    <div class="footer__logo ">Family<span class="blue">Expedition</span></div>
+                    <div class="footer__sub-text first-block__elem">Семейное агентство активного отдыха</div>
+
+                    <div class="contact__container_2 contact__container_3 first-block__elem">
+                        <img src="images/icons/phone-contact (1) 1.svg" alt="" class="footer-contact__img">
+                        <div class="footer-contact__number">+7 (495) 322 2332</div>
+                    </div>
+
+                    <a href="" class="footer__contact__link first-block__elem">Оставить заявку</a>
+
+
+                </div>
+
+                <div class="second-block block">
+                    <div class="title"> <span class="blue">Меню:</span> </div>
+                    <ul class="block__list">
+                        <li><a href="" class="second-block__item">Программы</a></li>
+                        <li><a href="" class="second-block__item">О нас и о местах</a></li>
+                        <li><a href="" class="second-block__item">Фотогалерея</a></li>
+                        <li><a href="" class="second-block__item">Полезное</a></li>
+                        <li><a href="" class="second-block__item">Отзывы</a></li>
+                        <li><a href="" class="second-block__item">Контакты</a></li>
+
+                    </ul>
+                </div>
+                <div class="third-block block">
+                    <div class="title"> <span class="blue">Наши туры:</span> </div>
+                    <ul class="block__list">
+                        <li><a href="" class="second-block__item">Добро пожаловать в Адыгею!</a></li>
+                        <li><a href="" class="second-block__item">Пещеры и водопады Адыгея</a></li>
+                        <li><a href="" class="second-block__item">Первый поход</a></li>
+                        <li><a href="" class="second-block__item">Поход на приют Фишт</a></li>
+                        <li><a href="" class="second-block__item">Через горы к морю</a></li>
+                        <li><a href="" class="second-block__item">Восходжение на г. Фишт и на г. Оштен</a></li>
+                        <li><a href="" class="second-block__item">Поход по Крыму</a></li>
+                    </ul>
+                </div>
+                <div class="fourth-block block">
+                    <div class="title"> <span class="blue">Мы в Инстаграме</span> </div>
+                    <div class="fourth-block__container">
+                        <div class="fourth-block__row">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                        </div>
+                        <div class="fourth-block__row">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                        </div>
+                        <div class="fourth-block__row">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            <img src="images/image 39.png" alt="" class="fourth-block__image">
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="popup" class="popup">
+        <a href="#header" class="popup__area"></a>
+        <div class="popup__body">
+            <div class="popup__content">
+                <a href="#header" class="popup__close">X</a>
+                <div class="popup__title">
+                    Оставить заявку
+                </div>
+                <form action="" class="popup__form">
+                    <div class="popup__container">
+                        <label for="username--id" class="form__label form__username--label">Ваше имя</label>
+                        <input type="text" class="form__username" name="username" id="username--id"
+                            placeholder="Наталья">
+                    </div>
+                    <div class="popup__container">
+                        <label for="" class="form__label form__telephone--label">Ваш телефон</label>
+                        <input type="number" name="telephone" class="form__telephone" id="telephone--id"
+                            placeholder="+ 7 (___) __ ___ ___">
+                    </div>
+                    <div class="popup__container form__container-last">
+                        <button class="form__button--for-send">Отправить</button>
+                        <div class="form__personal-data">Нажимая на кнопку, вы даете согласие на обработку
+                            персональных
+                            данных</div>
+
+                    </div>
+
+
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+    <div class="scrollup" onclick="topFunction()">
+        <div class="scrollup__images">
+            <img src="./images/next.png" alt="" class="scrollup__img">
+            <img src="./images/next.png" alt="" class="scrollup__img scrollup__second-img">
+        </div>
+
+
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="hamburger-menu">
+
+            <div class="menu__btn" onclick="openBurger()">
+                <span></span>
+            </div>
+
+            <ul class="menu__box ">
+                <li class="menu-list__a-hover menu__list-item"><a class="menu__item" href="#">Программы</a>
+                    <ul class="sub-menu__list">
+                        <li class="sub-menu__list-item sub-menu__list-item-first "><a href=""
+                                class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                    </ul>
+                </li>
+                <li><a class="menu__item" href="#">О нас и о местах</a></li>
+                <li><a class="menu__item" href="#">Фотогалерея</a></li>
+                <li class="menu-list__a-hover menu__list-item"><a class="menu__item" href="#">Полезное</a>
+                    <ul class="sub-menu__list">
+                        <li class="sub-menu__list-item sub-menu__list-item-first"><a href=""
+                                class="sub-menu__link">Вопрос / Ответ</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Прокат снаряжения</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Гигиена в походе</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Техника безопасности и
+                                правила поведения в походе</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Одежда и обувь для
+                                похода</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Список походной
+                                аптечки</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Трудности в походе</a>
+                        </li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор спальника</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор рюкзака</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Как правильно уложить
+                                рюкзак</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Списки снаряжения</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Документы</a></li>
+
+                    </ul>
+                </li>
+                <li><a class="menu__item" href="#">Отзывы</a></li>
+                <li><a class="menu__item" href="#">Блог</a></li>
+                <li><a class="menu__item" href="#">Контакты</a></li>
+
+            </ul>
+        </div>
+        <div class="up-container">
+            <div class="header__container">
+                <div> <a href="" class="header__logo" id="header__logo">Family<span class="blue">Expedition</a> </span>
+                </div>
+                <div class="header__social">
+                    <svg class="header__social-icon">
+                        <use xlink:href="images/sprite.svg#vk"></use>
+                    </svg>
+                    <svg class="header__social-icon">
+                        <use xlink:href="images/sprite.svg#inst"></use>
+                    </svg>
+
+                </div>
+                <nav class="navbar">
+                    <ul class="menu__list">
+                        <li class="menu__list-item menu-list__a-hover">
+                            <div class="navbar__container ">
+                                <a href="#home" class="navbar__a menu-list__a-hover">Программы</a>
+                                <a href="" class="navbar__a-arrow menu-list__a-hover"><img
+                                        src="images/icons/header arrow.svg" alt="" class="navbar__a-arrow-img"></a>
+
+                            </div>
+                            <ul class="sub-menu__list">
+                                <li class="sub-menu__list-item sub-menu__list-item-first "><a href=""
+                                        class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu__list-item"><a href="#features" class="navbar__a">О нас и о местах</a></li>
+                        <li class="menu__list-item"> <a href="#products" class="navbar__a">Фотогалерея</a></li>
+                        <li class="menu__list-item menu-list__a-hover">
+                            <div class="navbar__container">
+                                <a href="#categories" class="navbar__a menu-list__a-hover">Полезное</a>
+                                <a href="" class="navbar__a-arrow menu-list__a-hover"><img
+                                        src="images/icons/header arrow.svg" alt="" class="navbar__a-arrow-img"></a>
+                            </div>
+                            <ul class="sub-menu__list">
+                                <li class="sub-menu__list-item sub-menu__list-item-first"><a href=""
+                                        class="sub-menu__link">Вопрос / Ответ</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Прокат снаряжения</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Гигиена в походе</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Техника безопасности и
+                                        правила поведения в походе</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Одежда и обувь для
+                                        похода</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Список походной
+                                        аптечки</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Трудности в походе</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор спальника</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор рюкзака</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Как правильно уложить
+                                        рюкзак</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Списки снаряжения</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Документы</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="menu__list-item"><a href="" class="navbar__a">Отзывы</a></li>
+                        <li class="menu__list-item"><a href="" class="navbar__a">Блог</a></li>
+                        <li class="menu__list-item"><a href="#" class="navbar__a">Контакты</a></li>
+
+                    </ul>
+
+
+
+
+
+
+
+                </nav>
+
+                <div class="header__group contact">
+                    <div class="contact__container">
+                        <div class="contact__container_2">
+                            <img src="images/icons/phone-contact (1) 1.svg" alt="" class="contact__img">
+                            <div class="contact__number">+7 (495) 322 2332</div>
+                        </div>
+
+                        <a href="#popup" class="contact__link"> <span class="blue">Оставить заявку</span> </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+
+    <div class="banner" id="banner">
+        <div class="slider-banner">
+            <div class="banner-swiper swiper">
+                <div class="swiper-wrapper">
+                    <div class="banner-swiper-slide swiper-slide">
+
+                        <div class="slide-content2">
+                            <h1 class="banner__heading">Организация <span class="half">походов</span> для детей и
+                                взрослых
+                            </h1>
+                            <div class="container-for-line">
+                                <div class="line"></div>
+                                <div class="info__advantages">
+
+                                    <div class="info__container">
+
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                        <img src="images/bg.png" alt="" class="banner-image">
+                    </div>
+                    <div class="banner-swiper-slide swiper-slide">
+
+                        <div class="slide-content2">
+                            <h1 class="banner__heading">Организация <span class="half">походов</span> для детей и
+                                взрослых
+                            </h1>
+                            <div class="container-for-line">
+                                <div class="line"></div>
+                                <div class="info__advantages">
+
+                                    <div class="info__container">
+
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                        <img src="images/bg.png" alt="" class="banner-image">
+                    </div>
+                    <div class="banner-swiper-slide swiper-slide">
+
+                        <div class="slide-content2">
+                            <h1 class="banner__heading">Организация <span class="half">походов</span> для детей и
+                                взрослых
+                            </h1>
+                            <div class="container-for-line">
+                                <div class="line"></div>
+                                <div class="info__advantages">
+
+                                    <div class="info__container">
+
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                    <div class="info__container">
+                                        <div class="info__circle"></div>
+
+                                        <div class="info__text">Водим в горы
+                                            с 2007 года</div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                        <img src="images/bg.png" alt="" class="banner-image">
+                    </div>
+
+
+
+                </div>
+
+            </div>
+            <div class=" swiper-button-prev swiper-button-prev_banner"></div>
+            <div class="swiper-button-next swiper-button-next_banner"></div>
+        </div>
+    </div>
+    <main>
+
+        <div class="container">
+
+            <h2 class="main__heading heading">Активные <span class="half">семейные</span> программы</h2>
+            <div class="slider-expeditions">
+                <div class="main__family-slider2 swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev swiper-button-prev_main2"></div>
+                <div class="swiper-button-next swiper-button-next_main2"></div>
+            </div>
+        </div>
+
+
+        <div class="container">
+            <h2 class="main__heading heading"><span class="half">Бизнес </span>программы/корпоративы</h2>
+
+            <div class="slider-expeditions">
+                <div class="main__family-slider3 swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+
+                        </div>
+                        <div class="swiper-slide">
+
+                            <div class="slide-content">
+                                <div class="slide__header">
+                                    <div class="slide__icons">
+                                        <img src="images/icons/family.svg" alt="" class="slide__icon">
+                                        <img src="images/icons/tent.svg" alt="" class="slide__icon">
+                                    </div>
+                                    <div class="slide__text">Походы для детей и взрослых</div>
+                                    <div class="slide__subtext">Радиальный маршрут</div>
+                                </div>
+                                <div class="slide__info">
+                                    <div class="slide__data"> <span class="slide__half_1">18</span>
+                                        <br> <span class="slide__half_2">февраля</span>
+                                    </div>
+                                    <table class="slide__table">
+
+                                        <thead class="slide__table--head">
+                                            <tr class="slide__table--row">
+                                                <th class="slide__table--h">Дней</th>
+                                                <th class="slide__table--h">Регион</th>
+                                                <th class="slide__table--h">Сложность</th>
+                                                <th class="slide__table--h">Цена</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody class="slide__table--body">
+                                            <tr class="slide__table--row">
+                                                <td class="slide__table--data">8</td>
+                                                <td class="slide__table--data">Адыгея</td>
+                                                <td class="slide__table--data">Легкая</td>
+                                                <td class="slide__table--data">23 000 ₽</td>
+                                            </tr>
+                                        </tbody>
+
+
+
+                                    </table>
+                                </div>
+                            </div>
+
+                            <img src="images/photoactive1.png" alt="" class="slider-image">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev swiper-button-prev_main3"></div>
+                <div class="swiper-button-next swiper-button-next_main3"></div>
+            </div>
+
+        </div>
+
+
+        <div class="container">
+            <div class="main__form-for-queistion">
+
+                <h2 class="heading--form">Остались <span class="half">вопросы?</span> Задайте их прямо
+                    сейчас</h2>
+
+                <form action="" class="main__form form">
+                    <div class="form__container">
+                        <label for="username--id" class="form__label form__username--label">Ваше имя</label>
+                        <input type="text" class="form__username" name="username" id="username--id"
+                            placeholder="Наталья">
+                    </div>
+                    <div class="form__container">
+                        <label for="" class="form__label form__telephone--label">Ваш телефон</label>
+                        <input type="number" name="telephone" class="form__telephone" id="telephone--id"
+                            placeholder="+ 7 (___) __ ___ ___">
+                    </div>
+                    <div class="form__container form__container-last">
+                        <button class="form__button--for-send">Отправить</button>
+                        <div class="form__personal-data">Нажимая на кнопку, вы даете согласие на обработку
+                            персональных
+                            данных</div>
+
+                    </div>
+
+
+
+                </form>
+
+
+
+
+            </div>
+
+        </div>
+
+        <div class="up-container">
+            <div class="main__about-us about-us">
+                <img src="images/Aktivnyi_tur_v_Adygeyu_8 (1) 1.png" alt="about" class="about-us__image">
+                <div class="about-us__info">
+
+
+                    <div class="about-us__text">
+                        <h2 class="main__about-us_heading "><span class="blue">О нас</span> и о местах</h1>
+
+                            Мы FamilyExpedition - Семейное агентство активного отдыха.
+
+
+                            <br>
+                            <br>
+                            Евгений - инструктор горного туризма, спасатель, альпинист, водолаз.
+                            <br>
+                            <br>
+                            Екатерина - автор текстов, организатор мероприятий, любительница походов.
+                            <br>
+                            <br>
+                            Наши дети: Лев (10 лет) и Роман (7 лет). Ходят с нами в походы с 2015 года.
+                            <br>
+                            <br>
+                    </div>
+
+
+
+                    <div class="about-us__block">
+                        <img src="images/icons/comment (1) 1.png" alt="" class="about-us__icon">
+                        <div class="about-us__achieve">Водим группы в походы с 2007 года</div>
+
+                    </div>
+                    <div class="about-us__block">
+                        <img src="images/icons/comment (1) 1.png" alt="" class="about-us__icon">
+                        <div class="about-us__achieve">Водим группы в походы с 2007 года</div>
+
+                    </div>
+                    <div class="about-us__block">
+                        <img src="images/icons/comment (1) 1.png" alt="" class="about-us__icon">
+                        <div class="about-us__achieve">Водим группы в походы с 2007 года</div>
+
+                    </div>
+                    <div class="about-us__block">
+                        <img src="images/icons/comment (1) 1.png" alt="" class="about-us__icon">
+                        <div class="about-us__achieve">Водим группы в походы с 2007 года</div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="up-container">
+            <div class="main__first-place place">
+
+                <div class="place__text">
+                    <h2 class="place__heading">
+                        Адыгейский край
+                    </h2>
+                    <p class="place__info">
+                        Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько
+                        абзацев более
+                        менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык
+                        публичных
+                        выступлений в домашних условиях. При создании генератора мы использовали небезизвестный
+                        универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти
+                        предложений
+                        в абзаце, что позволяет сделать текст более привлекательным и живым для
+                        визуально-слухового
+                        восприятия.
+                    </p>
+                    <button class="place1__btn btn">Смотреть туры</button>
+                </div>
+                <img src="images/Mask Groupadygeya.png" alt="" class="place__image place__image1">
+            </div>
+        </div>
+        <div class="up-container">
+            <div class="main__second-place place">
+                <img src="images/Mask Groupadygeya.png" alt="" class=" place__image place__image2">
+                <div class="place__text">
+                    <h2 class="place__heading">
+                        Адыгейский край
+                    </h2>
+                    <p class="place__info">
+                        Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько
+                        абзацев более
+                        менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык
+                        публичных
+                        выступлений в домашних условиях. При создании генератора мы использовали небезизвестный
+                        универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти
+                        предложений
+                        в абзаце, что позволяет сделать текст более привлекательным и живым для
+                        визуально-слухового
+                        восприятия.
+                    </p>
+                    <button class="place__btn btn">Смотреть туры</button>
+                </div>
+
+            </div>
+        </div>
+        <div class="up-container">
+            <div class="main__reviews">
+                <h2 class="reviews-heading"> <span class="blue"> Отзывы</span> путешественников</h2>
+                <div class="reviews-container">
+                    <div class="reviews-swiper swiper">
+                        <div class="reviews-swiper-wrapper swiper-wrapper">
+                            <div class="reviews-swiper-slide swiper-slide">
+                                <div class="reviews__block">
+
+
+
+                                    <div class="reviews__header">
+                                        <div class="reviews__header-container">
+                                            <img src="images/avatar.png" alt="" class="reviews__user-pic">
+                                            <div class="reviews__header__heading-container">
+                                                <h4 class="reviews__user-name">Антонов Сергей</h4>
+                                                <h5 class="reviews__user-place">“Пещеры и водопады Адыгея”</h5>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="reviews__user-date">20/01/21</div>
+                                    </div>
+
+
+                                    <div class="reviews__text">
+                                        Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать
+                                        несколько
+                                        абзацев
+                                        более
+                                        менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить
+                                        навык
+                                        публичных
+                                        выступлений в домашних условиях. При создании генератора мы использовали
+                                        небезизвестный
+                                        универсальный код речей. Текст генерируется абзацами случайным образом от двух
+                                        до
+                                        десяти
+                                        предложений в абзаце, что позволяет сделать текст более привлекательным и живым
+                                        для
+                                        визуально-слухового восприятия.
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+                            <div class="reviews-swiper-slide swiper-slide">
+                                <div class="reviews__block">
+
+
+
+                                    <div class="reviews__header">
+                                        <div class="reviews__header-container">
+                                            <img src="images/avatar.png" alt="" class="reviews__user-pic">
+                                            <div class="reviews__header__heading-container">
+                                                <h4 class="reviews__user-name">Антонов Сергей</h4>
+                                                <h5 class="reviews__user-place">“Пещеры и водопады Адыгея”</h5>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="reviews__user-date">20/01/21</div>
+                                    </div>
+
+
+                                    <div class="reviews__text">
+                                        Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать
+                                        несколько
+                                        абзацев
+                                        более
+                                        менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить
+                                        навык
+                                        публичных
+                                        выступлений в домашних условиях. При создании генератора мы использовали
+                                        небезизвестный
+                                        универсальный код речей. Текст генерируется абзацами случайным образом от двух
+                                        до
+                                        десяти
+                                        предложений в абзаце, что позволяет сделать текст более привлекательным и живым
+                                        для
+                                        визуально-слухового восприятия.
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+                            <div class="reviews-swiper-slide swiper-slide">
+                                <div class="reviews__block">
+
+
+
+                                    <div class="reviews__header">
+                                        <div class="reviews__header-container">
+                                            <img src="images/avatar.png" alt="" class="reviews__user-pic">
+                                            <div class="reviews__header__heading-container">
+                                                <h4 class="reviews__user-name">Антонов Сергей</h4>
+                                                <h5 class="reviews__user-place">“Пещеры и водопады Адыгея”</h5>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="reviews__user-date">20/01/21</div>
+                                    </div>
+
+
+                                    <div class="reviews__text">
+                                        Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать
+                                        несколько
+                                        абзацев
+                                        более
+                                        менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить
+                                        навык
+                                        публичных
+                                        выступлений в домашних условиях. При создании генератора мы использовали
+                                        небезизвестный
+                                        универсальный код речей. Текст генерируется абзацами случайным образом от двух
+                                        до
+                                        десяти
+                                        предложений в абзаце, что позволяет сделать текст более привлекательным и живым
+                                        для
+                                        визуально-слухового восприятия.
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <div class="swiper-button-prev swiper-button-prev_reviews"></div>
+                        <div class="swiper-button-next swiper-button-next_reviews"></div>
+                    </div>
+                    <img src="images/Mask Groupadygeya.png" alt="" class="reviews-last-image">
+
+                </div>
+
+
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="up-container">
+                <div class="footer-container">
+
+                    <div class="first-block block">
+                        <div class="footer__logo ">Family<span class="blue">Expedition</span></div>
+                        <div class="footer__sub-text first-block__elem">Семейное агентство активного отдыха</div>
+
+                        <div class="contact__container_2 contact__container_3 first-block__elem">
+                            <img src="images/icons/phone-contact (1) 1.svg" alt="" class="footer-contact__img">
+                            <div class="footer-contact__number">+7 (495) 322 2332</div>
+                        </div>
+
+                        <a href="" class="footer__contact__link first-block__elem">Оставить заявку</a>
+
+
+                    </div>
+
+                    <div class="second-block block">
+                        <div class="title"> <span class="blue">Меню:</span> </div>
+                        <ul class="block__list">
+                            <li><a href="" class="second-block__item">Программы</a></li>
+                            <li><a href="" class="second-block__item">О нас и о местах</a></li>
+                            <li><a href="" class="second-block__item">Фотогалерея</a></li>
+                            <li><a href="" class="second-block__item">Полезное</a></li>
+                            <li><a href="" class="second-block__item">Отзывы</a></li>
+                            <li><a href="" class="second-block__item">Контакты</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="third-block block">
+                        <div class="title"> <span class="blue">Наши туры:</span> </div>
+                        <ul class="block__list">
+                            <li><a href="" class="second-block__item">Добро пожаловать в Адыгею!</a></li>
+                            <li><a href="" class="second-block__item">Пещеры и водопады Адыгея</a></li>
+                            <li><a href="" class="second-block__item">Первый поход</a></li>
+                            <li><a href="" class="second-block__item">Поход на приют Фишт</a></li>
+                            <li><a href="" class="second-block__item">Через горы к морю</a></li>
+                            <li><a href="" class="second-block__item">Восходжение на г. Фишт и на г. Оштен</a></li>
+                            <li><a href="" class="second-block__item">Поход по Крыму</a></li>
+                        </ul>
+                    </div>
+                    <div class="fourth-block block">
+                        <div class="title"> <span class="blue">Мы в Инстаграме</span> </div>
+                        <div class="fourth-block__container">
+                            <div class="fourth-block__row">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            </div>
+                            <div class="fourth-block__row">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            </div>
+                            <div class="fourth-block__row">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div id="popup" class="popup">
+            <a href="#header" class="popup__area"></a>
+            <div class="popup__body">
+                <div class="popup__content">
+                    <a href="#header" class="popup__close">X</a>
+                    <div class="popup__title">
+                        Оставить заявку
+                    </div>
+                    <form action="" class="popup__form">
+                        <div class="popup__container">
+                            <label for="username--id" class="form__label form__username--label">Ваше имя</label>
+                            <input type="text" class="form__username" name="username" id="username--id"
+                                placeholder="Наталья">
+                        </div>
+                        <div class="popup__container">
+                            <label for="" class="form__label form__telephone--label">Ваш телефон</label>
+                            <input type="number" name="telephone" class="form__telephone" id="telephone--id"
+                                placeholder="+ 7 (___) __ ___ ___">
+                        </div>
+                        <div class="popup__container form__container-last">
+                            <button class="form__button--for-send btn">Отправить</button>
+                            <div class="form__personal-data">Нажимая на кнопку, вы даете согласие на обработку
+                                персональных
+                                данных</div>
+
+                        </div>
+
+
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+        <div class="scrollup" onclick="topFunction()">
+            <div class="scrollup__images">
+                <img src="./images/next.png" alt="" class="scrollup__img">
+                <img src="./images/next.png" alt="" class="scrollup__img scrollup__second-img">
+            </div>
+
+
+        </div>
+
+    </main>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

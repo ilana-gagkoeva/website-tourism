@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header class="header-fixed-2" id="header">
+        <div class="hamburger-menu">
+
+            <div class="menu__btn" onclick="openBurger()">
+                <span></span>
+            </div>
+
+            <ul class="menu__box ">
+                <li class="menu-list__a-hover menu__list-item"><a class="menu__item" href="#">Программы</a>
+                    <ul class="sub-menu__list">
+                        <li class="sub-menu__list-item sub-menu__list-item-first "><a href=""
+                                class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                    </ul>
+                </li>
+                <li><a class="menu__item" href="#">О нас и о местах</a></li>
+                <li><a class="menu__item" href="#">Фотогалерея</a></li>
+                <li class="menu-list__a-hover menu__list-item"><a class="menu__item" href="#">Полезное</a>
+                    <ul class="sub-menu__list">
+                        <li class="sub-menu__list-item sub-menu__list-item-first"><a href=""
+                                class="sub-menu__link">Вопрос / Ответ</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Прокат снаряжения</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Гигиена в походе</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Техника безопасности и
+                                правила поведения в походе</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Одежда и обувь для
+                                похода</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Список походной
+                                аптечки</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Трудности в походе</a>
+                        </li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор спальника</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор рюкзака</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Как правильно уложить
+                                рюкзак</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Списки снаряжения</a></li>
+                        <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Документы</a></li>
+
+                    </ul>
+                </li>
+                <li><a class="menu__item" href="#">Отзывы</a></li>
+                <li><a class="menu__item" href="#">Блог</a></li>
+                <li><a class="menu__item" href="#">Контакты</a></li>
+
+            </ul>
+        </div>
+        <div class="up-container">
+            <div class="header__container">
+                <div> <a href="" class="header__logo" id="header__logo">Family<span class="blue">Expedition</a> </span>
+                </div>
+                <div class="header__social">
+                    <img src="images/icons/instagram-black.svg" alt="inst" class="header__social-link" id="inst">
+                    <img src="images/icons/vk-black.svg" alt="inst" class="header__social-link" id="vk">
+                </div>
+                <nav class="navbar">
+                    <ul class="menu__list">
+                        <li class="menu__list-item menu-list__a-hover">
+                            <div class="navbar__container ">
+                                <a href="#home" class="navbar__a menu-list__a-hover">Программы</a>
+                                <a href="" class="navbar__a-arrow menu-list__a-hover"><img
+                                        src="images/icons/fixed-downarrow.png" alt="" class="navbar__a-arrow-img"></a>
+
+                            </div>
+                            <ul class="sub-menu__list">
+                                <li class="sub-menu__list-item sub-menu__list-item-first "><a href=""
+                                        class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Программа 1</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="menu__list-item"><a href="#features" class="navbar__a">О нас и о местах</a></li>
+                        <li class="menu__list-item"> <a href="#products" class="navbar__a">Фотогалерея</a></li>
+                        <li class="menu__list-item menu-list__a-hover">
+                            <div class="navbar__container">
+                                <a href="#categories" class="navbar__a menu-list__a-hover">Полезное</a>
+                                <a href="" class="navbar__a-arrow menu-list__a-hover"><img
+                                        src="images/icons/fixed-downarrow.png" alt="" class="navbar__a-arrow-img"></a>
+                            </div>
+                            <ul class="sub-menu__list">
+                                <li class="sub-menu__list-item sub-menu__list-item-first"><a href=""
+                                        class="sub-menu__link">Вопрос / Ответ</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Прокат снаряжения</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Гигиена в походе</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Техника безопасности и
+                                        правила поведения в походе</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Одежда и обувь для
+                                        похода</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Список походной
+                                        аптечки</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Трудности в походе</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор спальника</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Выбор рюкзака</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Как правильно уложить
+                                        рюкзак</a></li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Списки снаряжения</a>
+                                </li>
+                                <li class="sub-menu__list-item"><a href="" class="sub-menu__link">Документы</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="menu__list-item"><a href="" class="navbar__a">Отзывы</a></li>
+                        <li class="menu__list-item"><a href="" class="navbar__a">Блог</a></li>
+                        <li class="menu__list-item"><a href="#" class="navbar__a">Контакты</a></li>
+
+                    </ul>
+                </nav>
+
+                <div class="header__group contact">
+                    <div class="contact__container">
+                        <div class="contact__container_2">
+                            <img src="images/icons/phone-contact (1) 1.svg" alt="" class="contact__img">
+                            <div class="contact__number">+7 (495) 322 2332</div>
+                        </div>
+
+                        <a href="#popup" class="contact__link">Оставить заявку</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <main class="main">
+        <div class="banner3">
+
+
+            <div class="banner3__content">
+                <div class="banner3__links">
+                    <a href="" class="banner3__link">Главная</a>
+                    <div class="links__delimeter">|</div>
+                    <a href="" class="banner3__link">Программы</a>
+                    <div class="links__delimeter">|</div>
+                    <a href="" class="banner3__link">Добро пожаловать в Адыгею</a>
+
+                </div>
+                <h2 class="banner3__heading heading">Добро пожаловать в Адыгею</h1>
+                    <h3 class="banner3__sub-heading sub-heading">Радиальный маршрут
+                </h2>
+            </div>
+
+            <div class="banner3__bg"></div>
+            <img src="./images/adygeya-oblozhka-1 2.png" alt="obl" class="banner3__image">
+
+
+        </div>
+        <div class="container">
+            <h3 class="group__heading sub-heading">Группа до <span class="blue">25</span> человек</h3>
+
+            <!-- <div class="group"> -->
+
+            <ul class="group__list">
+                <li class="group__element">
+                    <div class="group__element_container">
+                        <img src="./images/wall-clock (1) 1.png" alt="" class="group__element_image">
+                        <div class="group__element_text">7 дней/6 ночей</div>
+                        <div class="group__element_sub-text">текст</div>
+                    </div>
+                </li>
+                <li class="group__element">
+                    <div class="group__element_container">
+                        <img src="./images/backpack 1.png" alt="" class="group__element_image">
+                        <div class="group__element_text">Легко</div>
+                        <div class="group__element_sub-text">текст</div>
+                    </div>
+                </li>
+                <li class="group__element">
+                    <div class="group__element_container">
+                        <img src="./images/location (2) 1.png" alt="" class="group__element_image">
+                        <div class="group__element_text">Адыгея</div>
+                        <div class="group__element_sub-text">текст</div>
+                    </div>
+                </li>
+                <li class="group__element">
+                    <div class="group__element_container">
+                        <img src="./images/user (1) 1.png" alt="" class="group__element_image">
+                        <div class="group__element_text">от 6 лет</div>
+                        <div class="group__element_sub-text">текст</div>
+                    </div>
+                </li>
+                <li class="group__element">
+                    <div class="group__element_container">
+                        <img src="./images/calendar (1) 1.png" alt="" class="group__element_image">
+                        <div class="styled-select">
+                            <select name="data" id="select-data" class="group__data-list">
+                                <option value="06 июня" class="group__data-option" id="first-option" selected>06
+                                    июня
+                                </option>
+                                <option value="21 июля" class="group__data-option">21 июля</option>
+                                <option value="01 августа" class="group__data-option" id="last-option">01 августа
+                                </option>
+
+                            </select>
+                            <div class="select-arr-block">
+                                <img src="./images/icons/next (7) 1select.svg" class="select-arr" alt="">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </li>
+                <li class="group__element">
+                    <div class="group__element_container">
+                        <img src="./images/₽.png" alt="" class="group__element_image">
+                        <div class="group__element_text">34 000 руб</div>
+                        <div class="group__element_sub-text">Стоимость</div>
+                    </div>
+                </li>
+            </ul>
+            <!-- </div> -->
+        </div>
+
+        <div class="info2">
+            <h2 class="info2__heading heading">Как здесь хорошо!</h2>
+            <div class="text-container">
+                <div class="info2__text">
+                    <div class="tab__text">
+                        <p class="text">
+                            Этот маршрут мы разработали специально для первого знакомства, для путешественников,
+                            которые
+                            не
+                            бывали прежде в походах и не готовы свой первый раз в горах провести с тяжелым рюкзаком.
+                            Каждый
+                            день
+                            - новое место, новые впечатления. Этот тур можно сравнить с прогулкой или пикником. О
+                            романтике
+                            походов вам будут напоминать горные вершины вокруг, обед на костре, нахоженные тропы.
+                        <p></p>
+                        В этот тур мы приглашаем детей, родителей и их родителей
+                        Мы тестировали этот тур на своих детях – от 5 до 11 лет, как и все наши маршруты.
+                        <p></p>
+                        Мы специализируемся на походах уже 13 лет (в Крыму и Адыгее). Выбираем безопасные тропы,
+                        плавные
+                        подъемы и добавляем немного экстрима.
+
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="container">
+            <div class="slider">
+
+                <div class="welcome-slider swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slide-welcome">
+                            <img src="./images/icons/1200px-Falls_Creek_Rufabgo_SA07_-_Girlish_Braid_(Водопад__Девичья_коса_) 1.png"
+                                alt="">
+                        </div>
+                        <div class="swiper-slide  slide-welcome">
+                            <img src="./images/icons/1200px-Falls_Creek_Rufabgo_SA07_-_Girlish_Braid_(Водопад__Девичья_коса_) 1.png"
+                                alt="">
+
+                        </div>
+                        <div class="swiper-slide  slide-welcome">
+                            <img src="./images/icons/1200px-Falls_Creek_Rufabgo_SA07_-_Girlish_Braid_(Водопад__Девичья_коса_) 1.png"
+                                alt="">
+
+                        </div>
+                        <div class="swiper-slide  slide-welcome">
+                            <img src="./images/icons/1200px-Falls_Creek_Rufabgo_SA07_-_Girlish_Braid_(Водопад__Девичья_коса_) 1.png"
+                                alt="">
+
+                        </div>
+                        <div class="swiper-slide slide-welcome">
+                            <img src="./images/icons/1200px-Falls_Creek_Rufabgo_SA07_-_Girlish_Braid_(Водопад__Девичья_коса_) 1.png"
+                                alt="">
+
+                        </div>
+                        <div class="swiper-slide slide-welcome">
+                            <img src="./images/icons/1200px-Falls_Creek_Rufabgo_SA07_-_Girlish_Braid_(Водопад__Девичья_коса_) 1.png"
+                                alt="">
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="swiper-button-prev-welcome swiper-button-prev"></div>
+                <div class="swiper-button-next-welcome swiper-button-next"></div>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="container">
+            <div class="week-programs">
+                <h4 class="week-programs__heading heading">Программа по дням</h4>
+                <div class="tabs">
+                    <div class="tab">
+                        <input type="checkbox" id="chck1">
+                        <label class="tab-label" for="chck1">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1 <br><span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tab">
+                        <input type="checkbox" id="chck2">
+                        <label class="tab-label" for="chck2">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1 <br> <span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tab">
+                        <input type="checkbox" id="chck3">
+                        <label class="tab-label" for="chck3">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1<br> <span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tab">
+                        <input type="checkbox" id="chck4">
+                        <label class="tab-label" for="chck4">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1 <br> <span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tab">
+                        <input type="checkbox" id="chck5">
+                        <label class="tab-label" for="chck5">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1<br> <span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tab">
+                        <input type="checkbox" id="chck6">
+                        <label class="tab-label" for="chck6">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1<br> <span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="tab">
+                        <input type="checkbox" id="chck7">
+                        <label class="tab-label" for="chck7">
+                            <div class="tab-flex">
+                                <div class="tab-four-firsthalf">1 <br> <span class="tab-subtext">день</span>
+                                </div>
+                                <div class="tab-four-secondhalf">Заезд в гостиницу. Знакомство.
+                                    Инструктаж.</div>
+                            </div>
+                        </label>
+                        <div class="tab-content">
+                            <div class="tab-content-container">
+                                <div class="tab-content-text">
+                                    Завтрак в гостинице.
+                                    <br>
+                                    Прогулка к скале Чертов Палец. Пройдем по лесу, поднимемся к гротам.
+                                    Прогулка на
+                                    целый
+                                    день.
+                                    Обед на природе. Ужин в гостинице.
+                                </div>
+
+
+
+                                <img src="./images/programs-img.png" alt="">
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="trip-details">
+            <h4 class="trip-details__heading heading">Детали приключения</h4>
+
+            <div class="tabset">
+
+
+                <input onclick="radioCheck()" type="radio" name="tabset" id="tab1" aria-controls="price" checked>
+                <label onclick="radioCheck()" for="tab1">Стоимость тура</label>
+
+                <input onclick="radioCheck()" type="radio" name="tabset" id="tab2" aria-controls="how">
+                <label for="tab2" onclick="radioCheck()">Как добраться</label>
+
+                <input onclick="radioCheck()" type="radio" name="tabset" id="tab3" aria-controls="live">
+                <label onclick="radioCheck()" for="tab3">Проживание</label>
+
+                <input onclick="radioCheck()" type="radio" name="tabset" id="tab4" aria-controls="withyou">
+                <label onclick="radioCheck()" for="tab4">Что взять с собой</label>
+
+
+
+
+
+
+            </div>
+            <div class="tab-panels">
+                <section id="price" class="tab-panel">
+
+                    <div class="tab__text">
+                        <p> Взрослый: <strong> от 25 500 рублей</strong>
+                            <br>
+                            Ребенок (до 11 лет): <strong> от 23 500 рублей.</strong>
+                            <br>
+                            Группам от <strong>5 человек</strong> предоставляется скидка: <strong> 10%.</strong>
+                        </p>
+                        <p>Окончательная цена зависит от выбора гостиницы, в стоимость заложено проживание в
+                            гостевом
+                            доме. Мы предлагаем нашим туристам на выбор несколько гостиниц и гостевых домов
+                            Адыгеи.
+                            Стоимость тура может быть увеличена, в зависимости от уровня комфорта проживания.
+                        <p></p>
+                        В стоимость тура входят: питание, проживание в гостинице (размещение 2+1, 2+2), услуги
+                        инструктора-проводника, трансфер во время похода.В стоимость не входит: Экскурсия в
+                        Азишскую пещеру, Экскурсия в Хаджохскую теснину; трансфер​ из Краснодара/Белореченска.
+                        <p></p>
+                        В ​программе тура возможны небольшие изменения, связанные с погодными условиями и
+                        подготовленностью группы.
+                        <p></p>
+                        Походное меню составляется индивидуально под каждую группу, учитывая пожелания детей и
+                        родителей (аллергии, пристрастия ребенка к определенному продукту).
+
+                        </p>
+                    </div>
+                </section>
+                <section id="how" class="tab-panel">
+
+                    <div class="tab__text">
+                        <p> Как: <strong> от 25 500 рублей</strong>
+                            <br>
+                            Добраться: <strong> от 23 500 рублей.</strong>
+                            <br>
+                            Группам от <strong>5 человек</strong> предоставляется скидка: <strong> 10%.</strong>
+                        </p>
+                        <p>Ценность яблок кроется в их составе. Почти 80% яблок составляет вода. Остальная часть
+                            приходится на клетчатку, органические кислоты, углеводы. Именно зеленое яблоко
+                            рекомендуют употреблять во время диет. Среди фруктов яблоко является очень
+                            распространенным продуктом и практически целый год присутствует в нашем рационе
+                            питания.
+                            Употребление этих плодов натощак недопустимо при гастритах с повышенной
+                            кислотностью,
+                            язвенных болезнях, желчекаменной болезни.
+                        <p></p>
+                        Человеческий организм получает почти все необходимые вещества именно через пищу и воду.
+                        С
+                        питанием связаны все жизненно важные функции организма. Недостаток полезных веществ,
+                        содержащихся в том же мясе, например железа высокой биологической доступности, может
+                        вызвать
+                        серьезные проблемы со здоровьем.
+                        <p></p>
+                        С целью снизить число людей с ожирением рестораны быстрого питания и сети супермаркетов
+                        вводят новые, более полезные опции (например, салаты, сэндвичи с цельнозерновым хлебом
+                        или
+                        напитки без сахара), а также предоставляют информацию о пищевой ценности продуктов в
+                        меню
+                        или на упаковке. Вторично разогретая пища, особенно если после её приготовления прошло
+                        уже
+                        несколько часов, практически не содержит ни витаминов, ни других полезных веществ. На
+                        поведение потребителей могут повлиять не только вкусовые предпочтения, но и немедленные
+                        желания получить определенную еду.
+                        <p></p>
+                        Являясь одной из самых распространённых в мире сельскохозяйственных культур, рис
+                        занимает
+                        главенствующую позицию в национальной кухне сотен народов. В России до XIX века рис
+                        называли
+                        «сарацинское зерно». Более половины населения Земли питаются в основном именно рисом,
+                        что
+                        делает эту сельскохозяйственную культуру важнейшей на планете. В некоторых странах Азии
+                        из
+                        этого растения готовят такие напитки, как вино и пиво. Из рисовых зерён делают так
+                        называемую съедобную рисовую бумагу, применяемую в кондитерском деле.
+
+                        </p>
+                    </div>
+                </section>
+                <section id="live" class="tab-panel">
+
+                    <div class="tab__text">
+                        <p> Проживание: <strong> от 25 500 рублей</strong>
+                            <br>
+                            Ребенок (до 11 лет): <strong> от 23 500 рублей.</strong>
+                            <br>
+                            Группам от <strong>5 человек</strong> предоставляется скидка: <strong> 10%.</strong>
+                        </p>
+                        <p>Окончательная цена зависит от выбора гостиницы, в стоимость заложено проживание в
+                            гостевом
+                            доме. Мы предлагаем нашим туристам на выбор несколько гостиниц и гостевых домов
+                            Адыгеи.
+                            Стоимость тура может быть увеличена, в зависимости от уровня комфорта проживания.
+                        <p></p>
+                        В стоимость тура входят: питание, проживание в гостинице (размещение 2+1, 2+2), услуги
+                        инструктора-проводника, трансфер во время похода.В стоимость не входит: Экскурсия в
+                        Азишскую пещеру, Экскурсия в Хаджохскую теснину; трансфер​ из Краснодара/Белореченска.
+                        <p></p>
+                        В ​программе тура возможны небольшие изменения, связанные с погодными условиями и
+                        подготовленностью группы.
+                        <p></p>
+                        Походное меню составляется индивидуально под каждую группу, учитывая пожелания детей и
+                        родителей (аллергии, пристрастия ребенка к определенному продукту).
+
+                        </p>
+                    </div>
+                </section>
+                <section id="withyou" class="tab-panel">
+                    <div class="tab__text">
+                        <p> Что взять с собой: <strong> от 25 500 рублей</strong>
+                            <br>
+                            Ребенок (до 11 лет): <strong> от 23 500 рублей.</strong>
+                            <br>
+                            Группам от <strong>5 человек</strong> предоставляется скидка: <strong> 10%.</strong>
+                        </p>
+                        <p>Рис, гречка два отличных источника углеводов. Именно их при диете можно употреблять в
+                            небольших порциях. сли уж без кофе совсем никак, тогда лучше пить его уже после еды,
+                            и с
+                            добавлением молока. Для правильного перекуса прекрасно подойдет яблоко, стакан
+                            кефира
+                            или горсть орехов. Правильный завтрак спортсмена или человека с высокой физической
+                            активностью, отличается от завтрака обычного человека. Здоровое питание укрепляет
+                            иммунитет, особенно если совмещать его с занятиями спортом и прогулками на свежем
+                            воздухе.
+                        <p></p>
+                        Рис, гречка два отличных источника углеводов. Именно их при диете можно употреблять в
+                        небольших порциях. сли уж без кофе совсем никак, тогда лучше пить его уже после еды, и с
+                        добавлением молока. Для правильного перекуса прекрасно подойдет яблоко, стакан кефира
+                        или
+                        горсть орехов. Правильный завтрак спортсмена или человека с высокой физической
+                        активностью,
+                        отличается от завтрака обычного человека. Здоровое питание укрепляет иммунитет, особенно
+                        если совмещать его с занятиями спортом и прогулками на свежем воздухе.
+                        <p></p>
+                        Здоровый праздничный ужин вовсе не обязательно должен состоять из шпината, гречки и
+                        вареной
+                        куриной грудки. Самыми лучшими способами приготовления еды являются следующие: варка на
+                        пару, запекание или варка в воде. Помимо стандартных мандаринов и ананасов, отличным
+                        украшением любого стола станут необычные, экзотические фрукты. Здоровой может быть даже
+                        выпечка, если она приготовлена на пару.
+                        <p></p>
+                        Здоровый праздничный ужин вовсе не обязательно должен состоять из шпината, гречки и
+                        вареной
+                        куриной грудки. Самыми лучшими способами приготовления еды являются следующие: варка на
+                        пару, запекание или варка в воде. Помимо стандартных мандаринов и ананасов, отличным
+                        украшением любого стола станут необычные, экзотические фрукты. Здоровой может быть даже
+                        выпечка, если она приготовлена на пару.
+
+                        </p>
+                    </div>
+
+                </section>
+            </div>
+            <div class="social__buttons">
+                <button class="vk social__button">
+                    <img src="./images/icons/vk 1.png" alt="" class="social__img">
+                    <div class="social__title">Vkontakte</div>
+
+                </button>
+                <button class="inst social__button">
+                    <img src="./images/icons/instagram.png" alt="" class="social__img">
+                    <div class="social__title">Instagram</div>
+
+                </button>
+            </div>
+        </div>
+
+
+
+        <div class="container">
+            <div class="includes">
+                <h4 class="include__heading heading">
+                    Что включено/не включено
+                </h4>
+                <div class="include__boxes">
+                    <div class="include__box">
+                        <h5 class="include__box__heading">Включено</h5>
+                        <div class="include__box__options">
+                            <div class="include__box__option">
+                                <img src="./images/icons/comment (1) 1.png" alt="" class="include__box__img">
+                                <div class="include__box__text">Проживание в гостинице</div>
+                            </div>
+                            <div class="include__box__option">
+                                <img src="./images/icons/comment (1) 1.png" alt="" class="include__box__img">
+
+                                <div class="include__box__text">Проживание в гостинице</div>
+                            </div>
+                            <div class="include__box__option">
+                                <img src="./images/icons/comment (1) 1.png" alt="" class="include__box__img">
+
+                                <div class="include__box__text">Проживание в гостинице</div>
+                            </div>
+                            <div class="include__box__option">
+                                <img src="./images/icons/comment (1) 1.png" alt="" class="include__box__img">
+
+                                <div class="include__box__text">Проживание в гостинице</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="include__box">
+                        <h5 class="include__box__heading">Не включено</h5>
+                        <div class="include__box__options">
+                            <div class="include__box__option">
+                                <img src="./images/icons/error 1.svg" alt="" class="include__box__img">
+                                <div class="include__box__text">Экскурсия в Азишскую пещеру</div>
+                            </div>
+                            <div class="include__box__option">
+                                <img src="./images/icons/error 1.svg" alt="" class="include__box__img">
+
+                                <div class="include__box__text">Экскурсия в Азишскую пещеру</div>
+                            </div>
+                            <div class="include__box__option">
+                                <img src="./images/icons/error 1.svg" alt="" class="include__box__img">
+
+                                <div class="include__box__text">Экскурсия в Азишскую пещеру</div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container">
+            <div class="main__form-for-queistion">
+
+                <h2 class="heading--form">Остались <span class="half">вопросы?</span> Задайте их прямо
+                    сейчас</h2>
+
+                <form action="" class="main__form form">
+                    <div class="form__container">
+                        <label for="username--id" class="form__label form__username--label">Ваше имя</label>
+                        <input type="text" class="form__username" name="username" id="username--id"
+                            placeholder="Наталья">
+                    </div>
+                    <div class="form__container">
+                        <label for="" class="form__label form__telephone--label">Ваш телефон</label>
+                        <input type="number" name="telephone" class="form__telephone" id="telephone--id"
+                            placeholder="+ 7 (___) __ ___ ___">
+                    </div>
+                    <div class="form__container form__container-last">
+                        <button class="form__button--for-send">Отправить</button>
+                        <div class="form__personal-data">Нажимая на кнопку, вы даете согласие на обработку
+                            персональных
+                            данных</div>
+
+                    </div>
+
+
+
+                </form>
+
+
+
+
+            </div>
+
+        </div>
+
+        <footer class="footer">
+            <div class="up-container">
+                <div class="footer-container">
+
+                    <div class="first-block block">
+                        <div class="footer__logo ">Family<span class="blue">Expedition</span></div>
+                        <div class="footer__sub-text first-block__elem">Семейное агентство активного отдыха</div>
+
+                        <div class="contact__container_2 contact__container_3 first-block__elem">
+                            <img src="images/icons/phone-contact (1) 1.svg" alt="" class="footer-contact__img">
+                            <div class="footer-contact__number">+7 (495) 322 2332</div>
+                        </div>
+
+                        <a href="" class="footer__contact__link first-block__elem">Оставить заявку</a>
+
+
+                    </div>
+
+                    <div class="second-block block">
+                        <div class="title"> <span class="blue">Меню:</span> </div>
+                        <ul class="block__list">
+                            <li><a href="" class="second-block__item">Программы</a></li>
+                            <li><a href="" class="second-block__item">О нас и о местах</a></li>
+                            <li><a href="" class="second-block__item">Фотогалерея</a></li>
+                            <li><a href="" class="second-block__item">Полезное</a></li>
+                            <li><a href="" class="second-block__item">Отзывы</a></li>
+                            <li><a href="" class="second-block__item">Контакты</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="third-block block">
+                        <div class="title"> <span class="blue">Наши туры:</span> </div>
+                        <ul class="block__list">
+                            <li><a href="" class="second-block__item">Добро пожаловать в Адыгею!</a></li>
+                            <li><a href="" class="second-block__item">Пещеры и водопады Адыгея</a></li>
+                            <li><a href="" class="second-block__item">Первый поход</a></li>
+                            <li><a href="" class="second-block__item">Поход на приют Фишт</a></li>
+                            <li><a href="" class="second-block__item">Через горы к морю</a></li>
+                            <li><a href="" class="second-block__item">Восходжение на г. Фишт и на г. Оштен</a></li>
+                            <li><a href="" class="second-block__item">Поход по Крыму</a></li>
+                        </ul>
+                    </div>
+                    <div class="fourth-block block">
+                        <div class="title"> <span class="blue">Мы в Инстаграме</span> </div>
+                        <div class="fourth-block__container">
+                            <div class="fourth-block__row">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            </div>
+                            <div class="fourth-block__row">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            </div>
+                            <div class="fourth-block__row">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                                <img src="images/image 39.png" alt="" class="fourth-block__image">
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="scrollup" onclick="topFunction()">
+            <div class="scrollup__images">
+                <img src="./images/next.png" alt="" class="scrollup__img">
+                <img src="./images/next.png" alt="" class="scrollup__img scrollup__second-img">
+            </div>
+
+
+        </div>
+
+    </main>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+
+</html>
